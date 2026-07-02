@@ -1,0 +1,8 @@
+build/
+install/
+log/
+.vscode/
+
+src/robot_description/photos/
+src/robot_description/models/
+src/robot_description/worlds/
